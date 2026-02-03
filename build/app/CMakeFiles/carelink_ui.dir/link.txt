@@ -1,0 +1,1 @@
+/usr/bin/c++ -Wl,-search_paths_first -Wl,-headerpad_max_install_names CMakeFiles/carelink_ui.dir/main.cpp.o -o carelink_ui  ../src/libcarelink_core.a libimgui_lib.a ../_deps/glfw-build/src/libglfw3.a -framework Cocoa -framework IOKit -framework CoreFoundation -framework OpenGL

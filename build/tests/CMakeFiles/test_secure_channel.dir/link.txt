@@ -1,0 +1,1 @@
+/usr/bin/cc -Wl,-search_paths_first -Wl,-headerpad_max_install_names CMakeFiles/test_secure_channel.dir/test_secure_channel.c.o -o test_secure_channel  ../src/libcarelink_core.a

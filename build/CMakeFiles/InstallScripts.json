@@ -1,0 +1,12 @@
+{
+	"InstallScripts" : 
+	[
+		"/Users/rezami/CLionProjects/untitled/build/cmake_install.cmake",
+		"/Users/rezami/CLionProjects/untitled/build/src/cmake_install.cmake",
+		"/Users/rezami/CLionProjects/untitled/build/app/cmake_install.cmake",
+		"/Users/rezami/CLionProjects/untitled/build/_deps/glfw-build/cmake_install.cmake",
+		"/Users/rezami/CLionProjects/untitled/build/_deps/glfw-build/src/cmake_install.cmake",
+		"/Users/rezami/CLionProjects/untitled/build/tests/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

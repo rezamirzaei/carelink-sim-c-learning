@@ -1,0 +1,1 @@
+/usr/bin/cc -Wl,-search_paths_first -Wl,-headerpad_max_install_names CMakeFiles/test_sha256.dir/test_sha256.c.o -o test_sha256  ../src/libcarelink_core.a
